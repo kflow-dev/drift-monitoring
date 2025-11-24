@@ -1,4 +1,4 @@
 # drift monitoring
 
-Part of the Data Services Portfolio.
+This is one component of the Data Services Portfolio.
 
